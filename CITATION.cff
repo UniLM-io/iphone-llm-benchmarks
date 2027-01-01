@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this table, please cite it as below."
+title: "Language models on an iPhone: Pockelo measurements"
+type: dataset
+authors:
+  - name: "Pockelo"
+    website: "https://pockelo.com/"
+url: "https://pockelo.com/benchmarks/"
+license: CC-BY-4.0
+date-released: 2026-12-28
