@@ -1,10 +1,10 @@
-# Language models on an iPhone: measurements
+# LLM benchmarks on an iPhone: measured tokens per second
 
 15 entries: language models you can run on an iPhone without internet, with download size, speed, six small tasks and 38 questions about documents.
 
 **[Full table, method and limits](https://pockelo.com/benchmarks/)** · [results.csv](results.csv) · [Hugging Face dataset](https://huggingface.co/datasets/pockelo/pockelo-iphone-model-measurements)
 
-| Model | Download | Answers with a checked source (of 38) | Made up (of 10) | Word pieces per second | Small tasks solved (of 6) | Model licence |
+| Model | Download | Answers with a checked source (of 38) | Made up (of 10) | Tokens per second | Small tasks solved (of 6) | Model licence |
 |---|---|---|---|---|---|---|
 | Gemma 4 E2B | 2.84 GB | 30 | 2 | 22 | 6 | Apache-2.0 |
 | Qwen3 4B 2507 | 2.50 GB | 26 | 1 | 16 | 6 | Apache-2.0 |
@@ -24,7 +24,7 @@
 
 ## How it was measured
 
-- **Speed and small tasks:** on one iPhone 15 Pro Max. The CSV gives the day for each model.
+- **Speed and small tasks:** on one iPhone 15 Pro Max. Speed is the writing speed in tokens per second, timed on the phone and not estimated from the chip. The CSV calls it `word_pieces_per_second`. The CSV gives the day for each model.
 - **Answers about documents:** the same model files on a MacBook Pro, 24 and 25 December 2026, one run each. 38 questions have an answer in the sample papers. Ten more have none, and "made up" counts how often the model answered them anyway.
 - **Checked source** means the answer names a passage that passed the check in the test. It does not mean that the answer is right.
 - **Qwen3 4B Thinking 2507** ran out of room in 25 of its 38 answers, so its low count says little about the model.
