@@ -37,6 +37,6 @@ One phone, one run for the answers, small test sets. Two or three questions more
 
 ## Use and cite
 
-The table is free under [CC BY 4.0](LICENSE). Name Pockelo and link to https://pockelo.com/benchmarks/. Each model keeps its own licence.
+The table is free under [CC BY 4.0](LICENSE). Name Pockelo and link to https://pockelo.com/benchmarks/. To cite the data set: [doi.org/10.5281/zenodo.25865555](https://doi.org/10.5281/zenodo.25865555) (always the newest version). Each model keeps its own licence.
 
 Made by the team of [Pockelo](https://pockelo.com/), an iPhone app in development. Found a mistake? Open an issue.
